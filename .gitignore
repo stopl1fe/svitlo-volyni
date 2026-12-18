@@ -1,0 +1,17 @@
+/private-signing/
+/build/
+/app/build/
+.gradle/
+local.properties
+*.keystore
+*.jks
+*.p12
+*.dpapi
+
+*.pem
+*.key
+*.apk
+*.aab
+.env*
+.idea/
+*.iml
